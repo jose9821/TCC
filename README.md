@@ -62,11 +62,11 @@ A plataforma atua como uma ponte digital simplificada e responsiva entre estabel
 
 > Substitua os caminhos abaixo pelos arquivos de imagem salvos no seu repositório (ex.: `assets/vitrine.png`).
 
-### Tela Inicial / Vitrine de Alimentos
+### Tela Inicial / Imagens dos Alimentos
 ![Tela Inicial e Vitrine de Alimentos do RGEats](assets/Tela-inicial.png)
 
-### Cadastro e Gestão de Doações
-![Tela de Cadastro e Gestão de Doações do RGEats](assets/Tela-Inicial2.png)
+### Equipe de Desenvolvimento
+![Tela de Cadastro e Gestão de Doações do RGEats](assets/Tela-Inicial-2.png)
 
 ---
 
