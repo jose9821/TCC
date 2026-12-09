@@ -6,102 +6,126 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Concluido-light_green?style=for-the-badge" alt="Status">
+  <img src="https://img.shields.io/badge/Status-TCC_Apresentado_e_Concluído-brightgreen?style=for-the-badge" alt="Status">
   <img src="https://img.shields.io/badge/Instituição-ETEC_Rio_Grande_da_Serra-blue?style=for-the-badge" alt="ETEC">
   <img src="https://img.shields.io/badge/ODS_ONU-ODS_2_|_ODS_12-green?style=for-the-badge" alt="ODS ONU">
 </p>
 
 ---
 
-## 📌 Sumário Executivo
+## 📌 Sumário
 - [1. Visão Geral do Projeto](#1-visão-geral-do-projeto)
 - [2. Contextualização e Problemática](#2-contextualização-e-problemática)
-- [3. Proposta de Valor e Solução](#3-proposta-de-valor-e-solução)
-- [4. Metodologia de Pesquisa e Validação](#4-metodologia-de-pesquisa-e-validação)
-- [5. Arquitetura e Engenharia de Software](#5-arquitetura-e-engenharia-de-software)
-- [6. Cronograma de Desenvolvimento](#6-cronograma-de-desenvolvimento)
-- [7. Corpo Discente e Créditos](#7-corpo-discente-e-créditos)
+- [3. Solução e Funcionalidades Implementadas](#3-solução-e-funcionalidades-implementadas)
+- [4. Pesquisa de Campo e Validação](#4-pesquisa-de-campo-e-validação)
+- [5. Arquitetura e Stack Tecnológica](#5-arquitetura-e-stack-tecnológica)
+- [6. Como Executar o Projeto](#6-como-executar-o-projeto)
+- [7. Etapas Concluídas](#7-etapas-concluídas)
+- [8. Autores e Créditos](#8-autores-e-créditos)
 
 ---
 
 ## 1. Visão Geral do Projeto
 
-O **RGEats** é uma solução tecnológica desenvolvida como **Trabalho de Conclusão de Curso (TCC)** no curso Técnico em Informática para a Internet da **ETEC de Rio Grande da Serra**. 
+O **RGEats** é uma plataforma web desenvolvida e defendida como **Trabalho de Conclusão de Curso (TCC)** no curso Técnico em Informática para a Internet da **ETEC de Rio Grande da Serra (Centro Paula Souza)**.
 
-A aplicação surge da necessidade de aplicar conceitos avançados de desenvolvimento web, engenharia de requisitos e modelagem de banco de dados para resolver um desafio socioambiental crítico na esfera municipal: a disrupção na cadeia de redistribuição de excedentes alimentares.
+O projeto aplica engenharia de software, modelagem de banco de dados relacional e desenvolvimento web full-stack para resolver um desafio socioambiental real do município: conectar comércios geradores de excedentes alimentares a instituições sociais locais antes que os insumos percam a validade.
 
-### 🌐 Alinhamento com a Agenda 2030 (ODS / ONU)
-O projeto está fundamentado nos Objetivos de Desenvolvimento Sustentável da Organização das Nações Unidas:
-* **ODS 2 (Fome Zero e Agricultura Sustentável):** Apoio no combate à vulnerabilidade alimentar por meio do reaproveitamento seguro de insumos.
-* **ODS 12 (Consumo e Produção Responsáveis):** Fomento à economia circular e redução expressiva do descarte precoce de hortifrutis e perecíveis.
+### 🌐 Alinhamento com a Agenda 2030 (ONU)
+- **ODS 2 (Fome Zero e Agricultura Sustentável):** Combate à insegurança alimentar por meio do reaproveitamento seguro de alimentos.
+- **ODS 12 (Consumo e Produção Responsáveis):** Estímulo à economia circular e redução do descarte precoce de perecíveis.
 
 ---
 
 ## 2. Contextualização e Problemática
 
-O município de Rio Grande da Serra apresenta discrepâncias socioeconômicas marcantes, nas quais parcelas da população enfrentam quadros de insegurança alimentar moderada a grave. Paradoxalmente, comércios locais, feiras livres, hortifrutis e estabelecimentos do setor alimentício geram diariamente um volume considerável de insumos adequados para consumo, mas que são descartados por entraves de logística e prazo comercial.
+Em Rio Grande da Serra, parcelas da população enfrentam vulnerabilidade alimentar, enquanto feiras livres, hortifrutis e mercados descartam diariamente alimentos próprios para consumo devido a entraves logísticos e prazos comerciais curtos.
 
-### 🔍 Gargalos Identificados:
-1. **Ineficiência Logística:** Ausência de um canal rápido e integrado para conectar doadores e entidades receptoras dentro da janela de validade dos alimentos.
-2. **Invisibilidade dos Dados:** Falta de mapeamento centralizado sobre quais regiões concentram os maiores volumes de desperdício e onde se localizam as demandas mais urgentes.
-3. **Escassez de Recursos:** Instituições assistenciais atuam com orçamentos restritos, dificultando a busca proativa por doações.
-
----
-
-## 3. Proposta de Valor e Solução
-
-O **RGEats** propõe o desenvolvimento de um **ecossistema web simplificado e intuitivo** que atua como ponte entre os agentes geradores de excedentes e as entidades responsáveis pelo suporte social no município.
-
-### 🎯 Principais Objetivos:
-* **Mapeamento Ativo:** Registrar estabelecimentos parceiros e sinalizar lotes de alimentos disponíveis para resgate.
-* **Agilização do Fluxo de Notificação:** Alertar entidades cadastradas assim que um lote for disponibilizado.
-* **Rastreabilidade Básica:** Monitorar o volume de alimentos reaproveitados e o impacto gerado na comunidade.
+### 🔍 Gargalos Endereçados pelo Sistema:
+1. **Ineficiência Logística:** Criação de um canal direto e ágil entre doadores e receptores dentro da janela de validade dos produtos.
+2. **Invisibilidade dos Dados:** Centralização das informações sobre oferta de excedentes e demandas locais.
+3. **Escassez de Recursos:** Redução do custo operacional de busca para entidades assistenciais.
 
 ---
 
-## 4. Metodologia de Pesquisa e Validação
+## 3. Solução e Funcionalidades Implementadas
 
-Para embasar a construção da plataforma com dados empíricos e alinhados à realidade local, a equipe estruturou um plano de pesquisa em três frentes:
+A plataforma atua como uma ponte digital simplificada e responsiva entre estabelecimentos parceiros e entidades assistenciais.
 
-1. **Sessões de Ideação e Brainstorming:** Utilização de dinâmicas de *Design Thinking* para delimitação do escopo e definição das personas do sistema.
-2. **Coleta Quantitativa de Dados:** Aplicação de questionário estruturado (via *Google Forms*) para mapear o perfil de consumo e a percepção da comunidade sobre o desperdício alimentar.
-3. **Mapeamento de Campo e Articulação Institucional:** Levantamento dos principais pontos de circulação de alimentos na cidade (mercados, feirantes, escolas e associações de bairro) para identificar potenciais parceiros e validadores do modelo.
+### 🎯 Principais Recursos Entregues:
+- **Gestão de Usuários e Perfis:** Cadastro e autenticação diferenciada para estabelecimentos doadores e instituições receptoras.
+- **Mapeamento e Vitrine de Excedentes:** Registro de lotes disponíveis com descrição, quantidade e prazo de retirada.
+- **Fluxo Ágil de Reserva e Notificação:** Comunicação rápida para sinalização e reserva de doações disponíveis.
+- **Rastreabilidade de Impacto:** Histórico de transações concluídas para acompanhamento do volume de alimentos reaproveitados.
 
----
-
-## 5. Arquitetura e Engenharia de Software
-
-O ecossistema do RGEats adota uma arquitetura focada em leveza, responsividade e facilidade de manutenção em ambientes de hospedagem web padrão.
-
-### 🛠️ Stack Tecnológica
-* **Front-end:** HTML5, CSS3, JavaScript (Interfaces responsivas focadas em usabilidade e acessibilidade).
-* **Back-end:** PHP (Processamento de regras de negócio, rotas e autenticação).
-* **Banco de Dados:** MySQL (Modelagem relacional para garantia de integridade dos dados de usuários, doações e cadastros).
-* **Versionamento & Governança:** Git e GitHub.
-* * **Outras Ferramentas:** Figma, Firezilla, XAMPP, VScode, Brackets, Gemini, Claude, CHATgpt, Draw.io
+> 💡 **Dica:** Antes de subir no GitHub, você pode inserir aqui 2 ou 3 capturas de tela do sistema funcionando.
 
 ---
 
-## 6. Cronograma de Desenvolvimento
+## 4. Pesquisa de Campo e Validação
 
-- [x] **Fase 1: Concepção e Ideação** — Brainstorming, delimitação do problema e levantamento de requisitos, alem da utilização do Figma para a estrutução do site, Draw.io para a criação de Fluxogramas e lógica.
-- [x] **Fase 2: Pesquisa de Campo & Mapeamento** — Coleta de dados quantitativos e contato com atores locais com o uso de google forms.
-- [x] **Fase 3: Prototipagem e Modelagem** — Criação de wireframes(Figma), Diagrama Entidade-Relacionamento (Draw.io) (DER) e fluxos de tela.
-- [x] **Fase 4: Desenvolvimento e Integração** — Codificação do Front-end, Back-end PHP e banco de Dados MySQL com auxilio de IA.
-- [x] **Fase 5: Testes, Refinamento e Defesa** — Homologação das funcionalidades, ajustes de Pré-TCC e apresentação final.
+O desenvolvimento foi embasado em dados empíricos coletados junto à comunidade de Rio Grande da Serra:
+
+1. **Ideação e Escopo:** Dinâmicas de *Design Thinking* para definição de personas e regras de negócio.
+2. **Pesquisa Quantitativa:** Aplicação de formulário estruturado (*Google Forms*) para mapear hábitos de consumo e percepção sobre o desperdício na cidade.
+3. **Mapeamento Local:** Levantamento de feirantes, mercados e associações de bairro para validar a viabilidade operacional do fluxo de doação.
 
 ---
 
-## 7. Corpo Discente e Créditos
+## 5. Arquitetura e Stack Tecnológica
 
-### 👨‍💻 Equipe de Desenvolvedores
-* **Gustavo Alves dos Santos**
-* **José Vitor dos Santos Pereira**
-* **Raphael Pierre Lima da Silva**
-* **Ryan Rodrigues Gonçalves**
-* **Thiago Siqueira Russo**
+O sistema foi projetado com foco em leveza, responsividade e compatibilidade com ambientes de hospedagem web padrão.
 
-**Orientação Acadêmica:** Corpo Docente do Curso Técnico em Informática para a Internet
-**Orientador:** José Victor Moreira da Silva dos Santos
-**Instituição:** ETEC de Rio Grande da Serra / Centro Paula Souza  
+* **Front-end:** HTML5, CSS3, JavaScript
+* **Back-end:** PHP
+* **Banco de Dados:** MySQL (Modelagem relacional)
+* **Prototipagem e Modelagem:** Figma, Draw.io (Fluxogramas e DER)
+* **Ambiente e Versionamento:** Git, GitHub, XAMPP, FileZilla, VS Code, Brackets
+* **Apoio ao Desenvolvimento:** Gemini, Claude e ChatGPT (auxílio em revisão de código, documentação e depuração)
+
+---
+
+## 6. Como Executar o Projeto
+
+Para rodar o **RGEats** localmente em seu ambiente de desenvolvimento:
+
+1. **Clone o repositório:**
+   ```bash
+   git clone [https://github.com/SEU-USUARIO/RGEats.git](https://github.com/SEU-USUARIO/RGEats.git)
+   ```
+2. **Configure o servidor local:**
+   - Mova a pasta do projeto para o diretório `htdocs` do **XAMPP** (ou equivalente).
+   - Inicie os serviços **Apache** e **MySQL**.
+3. **Importe o banco de dados:**
+   - Acesse `http://localhost/phpmyadmin`.
+   - Crie um banco de dados (ex: `rgeats`) e importe o arquivo `.sql` disponível na pasta `/database` do repositório.
+4. **Ajuste a conexão:**
+   - Verifique as credenciais de acesso no arquivo de configuração do banco (ex: `conexao.php`).
+5. **Acesse no navegador:**
+   - Abra `http://localhost/RGEats`.
+
+---
+
+## 7. Etapas Concluídas
+
+- [x] **Fase 1: Concepção e Ideação** — Levantamento de requisitos, fluxogramas (Draw.io) e estruturação inicial (Figma).
+- [x] **Fase 2: Pesquisa de Campo & Mapeamento** — Coleta de dados via Google Forms e mapeamento de atores locais.
+- [x] **Fase 3: Prototipagem e Modelagem** — Wireframes de alta fidelidade (Figma) e Diagrama Entidade-Relacionamento (DER).
+- [x] **Fase 4: Desenvolvimento e Integração** — Implementação do Front-end, Back-end em PHP e integração com MySQL.
+- [x] **Fase 5: Testes, Homologação e Defesa Final** — Validação das funcionalidades, ajustes pós-banca e apresentação oficial do TCC.
+
+---
+
+## 8. Autores e Créditos
+
+### 👨‍💻 Equipe de Desenvolvimento
+- **Gustavo Alves dos Santos**
+- **José Vitor dos Santos Pereira**
+- **Raphael Pierre Lima da Silva**
+- **Ryan Rodrigues Gonçalves**
+- **Thiago Siqueira Russo**
+
+**Orientador:** Prof. José Victor Moreira da Silva dos Santos  
+**Coordenação / Apoio:** Corpo Docente do Curso Técnico em Informática para a Internet  
+**Instituição:** ETEC de Rio Grande da Serra — Centro Paula Souza  
 **Ano de Conclusão:** 2026
