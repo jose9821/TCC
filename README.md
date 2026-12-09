@@ -66,7 +66,7 @@ A plataforma atua como uma ponte digital simplificada e responsiva entre estabel
 ![Tela Inicial e Vitrine de Alimentos do RGEats](assets/Tela-inicial.png)
 
 ### Equipe de Desenvolvimento
-![Tela de Cadastro e Gestão de Doações do RGEats](assets/Tela-Inicial-2.png)
+![Tela de Cadastro e Gestão de Doações do RGEats](assets/Tela-inicial-2.png)
 
 ---
 
