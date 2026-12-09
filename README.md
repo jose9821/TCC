@@ -60,7 +60,6 @@ A plataforma atua como uma ponte digital simplificada e responsiva entre estabel
 
 ## 📸 Capturas de Tela
 
-> Substitua os caminhos abaixo pelos arquivos de imagem salvos no seu repositório (ex.: `assets/vitrine.png`).
 
 ### Tela Inicial / Imagens dos Alimentos
 ![Tela Inicial e Vitrine de Alimentos do RGEats](assets/Tela-inicial.png)
