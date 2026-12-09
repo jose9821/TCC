@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Em_Desenvolvimento-yellow?style=for-the-badge" alt="Status">
+  <img src="https://img.shields.io/badge/Status-Concluido-light_green?style=for-the-badge" alt="Status">
   <img src="https://img.shields.io/badge/Instituição-ETEC_Rio_Grande_da_Serra-blue?style=for-the-badge" alt="ETEC">
   <img src="https://img.shields.io/badge/ODS_ONU-ODS_2_|_ODS_12-green?style=for-the-badge" alt="ODS ONU">
 </p>
@@ -88,7 +88,7 @@ O ecossistema do RGEats adota uma arquitetura focada em leveza, responsividade e
 - [x] **Fase 2: Pesquisa de Campo & Mapeamento** — Coleta de dados quantitativos e contato com atores locais com o uso de google forms.
 - [x] **Fase 3: Prototipagem e Modelagem** — Criação de wireframes(Figma), Diagrama Entidade-Relacionamento (Draw.io) (DER) e fluxos de tela.
 - [x] **Fase 4: Desenvolvimento e Integração** — Codificação do Front-end, Back-end PHP e banco de Dados MySQL com auxilio de IA.
-- [ ] **Fase 5: Testes, Refinamento e Defesa** — Homologação das funcionalidades, ajustes de Pré-TCC e apresentação final.
+- [x] **Fase 5: Testes, Refinamento e Defesa** — Homologação das funcionalidades, ajustes de Pré-TCC e apresentação final.
 
 ---
 
