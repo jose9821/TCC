@@ -58,7 +58,15 @@ A plataforma atua como uma ponte digital simplificada e responsiva entre estabel
 - **Fluxo Ágil de Reserva e Notificação:** Comunicação rápida para sinalização e reserva de doações disponíveis.
 - **Rastreabilidade de Impacto:** Histórico de transações concluídas para acompanhamento do volume de alimentos reaproveitados.
 
-> 💡 **Dica:** Antes de subir no GitHub, você pode inserir aqui 2 ou 3 capturas de tela do sistema funcionando.
+## 📸 Capturas de Tela
+
+> Substitua os caminhos abaixo pelos arquivos de imagem salvos no seu repositório (ex.: `assets/vitrine.png`).
+
+### Tela Inicial / Vitrine de Alimentos
+![Tela Inicial e Vitrine de Alimentos do RGEats](assets/Tela-inicial.png)
+
+### Cadastro e Gestão de Doações
+![Tela de Cadastro e Gestão de Doações do RGEats](assets/Tela-Inicial2.png)
 
 ---
 
